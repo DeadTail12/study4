@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.local-vms/
+*.iso
+*.vdi
+*.vmdk
+*.vhd*
+*.ova
+*.log
+result-*.json
+.DS_Store
