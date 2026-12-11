@@ -1,0 +1,10 @@
+{
+  "initial_x": 0,
+  "iterations": 50,
+  "local_iterations": 25,
+  "node": "B",
+  "peer_iterations": 25,
+  "status": "ok",
+  "total_delta": 294,
+  "x": 294
+}

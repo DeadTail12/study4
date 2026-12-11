@@ -1,0 +1,79 @@
+EVIDENCE_B_50_START
+tinycore-b
+16.2
+x86_64
+Python 3.9.23
+node.py SHA256=de8ab60d7879756b6c72809aa9fb0fd16345ef2698a7f798b8bf43d78e24243a
+eth1      Link encap:Ethernet  HWaddr 08:00:27:EE:EF:39
+          inet addr:192.168.50.12  Bcast:192.168.50.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:67 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:65 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000
+          RX bytes:7794 (7.6 KiB)  TX bytes:7607 (7.4 KiB)
+          Interrupt:16 Base address:0xd240
+
+PING 192.168.50.11 (192.168.50.11): 56 data bytes
+64 bytes from 192.168.50.11: seq=0 ttl=64 time=25.622 ms
+64 bytes from 192.168.50.11: seq=1 ttl=64 time=4.191 ms
+64 bytes from 192.168.50.11: seq=2 ttl=64 time=5.444 ms
+64 bytes from 192.168.50.11: seq=3 ttl=64 time=3.928 ms
+
+--- 192.168.50.11 ping statistics ---
+4 packets transmitted, 4 packets received, 0% packet loss
+round-trip min/avg/max = 3.928/9.796/25.622 ms
+LISTENING 192.168.50.12:5000 node=B
+CONNECTED peer=192.168.50.11:41374
+START node=B iterations=50 initial_x=0
+STEP 001/50 REMOTE node=A delta=+8 x=8
+STEP 002/50 LOCAL node=B delta=+3 x=11
+STEP 003/50 REMOTE node=A delta=+9 x=20
+STEP 004/50 LOCAL node=B delta=+4 x=24
+STEP 005/50 REMOTE node=A delta=+8 x=32
+STEP 006/50 LOCAL node=B delta=+1 x=33
+STEP 007/50 REMOTE node=A delta=+8 x=41
+STEP 008/50 LOCAL node=B delta=+10 x=51
+STEP 009/50 REMOTE node=A delta=+9 x=60
+STEP 010/50 LOCAL node=B delta=+8 x=68
+STEP 011/50 REMOTE node=A delta=+10 x=78
+STEP 012/50 LOCAL node=B delta=+3 x=81
+STEP 013/50 REMOTE node=A delta=+4 x=85
+STEP 014/50 LOCAL node=B delta=+2 x=87
+STEP 015/50 REMOTE node=A delta=+3 x=90
+STEP 016/50 LOCAL node=B delta=+6 x=96
+STEP 017/50 REMOTE node=A delta=+9 x=105
+STEP 018/50 LOCAL node=B delta=+2 x=107
+STEP 019/50 REMOTE node=A delta=+8 x=115
+STEP 020/50 LOCAL node=B delta=+4 x=119
+STEP 021/50 REMOTE node=A delta=+10 x=129
+STEP 022/50 LOCAL node=B delta=+5 x=134
+STEP 023/50 REMOTE node=A delta=+3 x=137
+STEP 024/50 LOCAL node=B delta=+1 x=138
+STEP 025/50 REMOTE node=A delta=+2 x=140
+STEP 026/50 LOCAL node=B delta=+6 x=146
+STEP 027/50 REMOTE node=A delta=+8 x=154
+STEP 028/50 LOCAL node=B delta=+10 x=164
+STEP 029/50 REMOTE node=A delta=+5 x=169
+STEP 030/50 LOCAL node=B delta=+3 x=172
+STEP 031/50 REMOTE node=A delta=+3 x=175
+STEP 032/50 LOCAL node=B delta=+9 x=184
+STEP 033/50 REMOTE node=A delta=+2 x=186
+STEP 034/50 LOCAL node=B delta=+7 x=193
+STEP 035/50 REMOTE node=A delta=+9 x=202
+STEP 036/50 LOCAL node=B delta=+1 x=203
+STEP 037/50 REMOTE node=A delta=+1 x=204
+STEP 038/50 LOCAL node=B delta=+10 x=214
+STEP 039/50 REMOTE node=A delta=+10 x=224
+STEP 040/50 LOCAL node=B delta=+1 x=225
+STEP 041/50 REMOTE node=A delta=+7 x=232
+STEP 042/50 LOCAL node=B delta=+10 x=242
+STEP 043/50 REMOTE node=A delta=+8 x=250
+STEP 044/50 LOCAL node=B delta=+5 x=255
+STEP 045/50 REMOTE node=A delta=+10 x=265
+STEP 046/50 LOCAL node=B delta=+5 x=270
+STEP 047/50 REMOTE node=A delta=+3 x=273
+STEP 048/50 LOCAL node=B delta=+7 x=280
+STEP 049/50 REMOTE node=A delta=+10 x=290
+STEP 050/50 LOCAL node=B delta=+4 x=294
+RESULT {"initial_x": 0, "iterations": 50, "local_iterations": 25, "node": "B", "peer_iterations": 25, "status": "ok", "total_delta": 294, "x": 294}
+EVIDENCE_B_50_DONE
